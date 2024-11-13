@@ -1,1 +1,3 @@
-Welcome to the GeneNets wiki!
+Welcome to the GNA wiki!
+
+
