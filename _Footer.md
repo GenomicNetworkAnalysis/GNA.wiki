@@ -1,0 +1,1 @@
+![](https://github.com/GenomicNetworkAnalysis/GNA/blob/main/figures/GNAlogo.png)
