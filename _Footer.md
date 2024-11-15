@@ -1,1 +1,1 @@
-![](https://github.com/GenomicNetworkAnalysis/GNA/blob/main/figures/GNAbanner.png)
+![](https://github.com/GenomicNetworkAnalysis/GNA/blob/main/figures/GNAbanner_small.png)
